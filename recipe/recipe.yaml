@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: google-cloud-batch
-  version: "0.22.7"
+  version: "0.22.8"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/google_cloud_batch-${{ version }}.tar.gz
-  sha256: 6d1028a563de3313e008dbbd94ffe9a509dc0d0f759c894703ac3210068ea48e
+  sha256: 6a90ebd90c53f86f4ce66c2361ef827d3715670e658d1400553dbec2ace0d2a3
 
 build:
   number: 0
